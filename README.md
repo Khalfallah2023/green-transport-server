@@ -7,7 +7,7 @@ Serveur MCP pour calculer et comparer les émissions CO2 des différents modes d
 - **calculate_trip_emissions**: Calcule les émissions d'un trajet
 - **compare_transport_modes**: Compare tous les modes de transport
 - **yearly_commute_impact**: Calcule l'impact annuel des trajets domicile-travail
-- **suggest_alternative** (bonus): Suggère une alternative plus écologique
+- **suggest_alternative**: Suggère une alternative plus écologique
 
 ## 📦 Installation
 ```bash
